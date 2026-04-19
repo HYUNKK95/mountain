@@ -1,0 +1,3 @@
+- {{ npc.key }} | {{ npc.name }} | {{ npc.tier }}
+  말투: {{ npc.speech_style | default("") }}
+  성격: {{ npc.personality | default([]) | join(", ") }}

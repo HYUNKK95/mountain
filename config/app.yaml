@@ -1,0 +1,34 @@
+# config/app.yaml — 런타임 앱 설정 (plan.md §1-5)
+output_budget:
+  narration_sentences: 8
+  dialogue_lines: 1
+  status_box: reserved
+
+retry:
+  planner_json_parse: 1
+  writer_status_box: 2
+  state_json_parse: 1
+
+save_slots:
+  auto: 3
+  manual_unlimited: true
+
+forbidden_words:
+  # 저작권 보호용 블랙리스트(대표 작품 주요 인물/세력명). 필요 시 관리자가 확장.
+  - 화산귀환
+  - 청명
+  - 운해검
+
+status_box_required_sections:
+  - "◈ 기본 정보"
+  - "◈ 현재 자원"
+  - "◈ 성장 스탯"
+  - "◈ 상태 & 무공"
+  - "◈ 소지 & 경제"
+  - "◈ 주요 인연"
+
+turn:
+  summary_every_n: 20
+
+constitution:
+  active_version_fallback: "v3.0"

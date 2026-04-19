@@ -1,0 +1,61 @@
+# config/constants.yaml — 경지계수·구간표·가격표 (MASTER_PROMPT §3-3, §9-3)
+tier_coefficient:
+  범인: 1.0
+  삼류: 1.2
+  이류: 1.5
+  일류: 2.0
+  절정: 3.0
+  초절정: 4.5
+  화경: 6.5
+  현경: 10.0
+
+tier_order:
+  - 범인
+  - 삼류
+  - 이류
+  - 일류
+  - 절정
+  - 초절정
+  - 화경
+  - 현경
+
+tier_breakthrough_requirements:
+  삼류: { stat_sum_min: 50,  min_neikong: 10,  need_mastery_pct: 0,  realtimes: 0  }
+  이류: { stat_sum_min: 150, min_neikong: 30,  need_mastery_pct: 40, realtimes: 10 }
+  일류: { stat_sum_min: 300, min_neikong: 80,  need_mastery_pct: 60, realtimes: 30 }
+  절정: { stat_sum_min: 500, min_neikong: 150, need_mastery_pct: 80, realtimes: 50 }
+  초절정: { stat_sum_min: 700, min_neikong: 300, need_mastery_pct: 90, realtimes: 100 }
+  화경: { stat_sum_min: 850, min_neikong: 500, need_mastery_pct: 95, realtimes: 150 }
+  현경: { stat_sum_min: 950, min_neikong: 800, need_mastery_pct: 100, realtimes: 200 }
+
+relation_thresholds:
+  - { min: -100, max: -81, label: "살의" }
+  - { min: -80,  max: -61, label: "적의" }
+  - { min: -60,  max: -41, label: "경계" }
+  - { min: -40,  max: -21, label: "냉소" }
+  - { min: -20,  max: 20,  label: "중립" }
+  - { min: 21,   max: 40,  label: "흥미" }
+  - { min: 41,   max: 60,  label: "호감" }
+  - { min: 61,   max: 80,  label: "존중" }
+  - { min: 81,   max: 99,  label: "신뢰" }
+  - { min: 100,  max: 100, label: "충성" }
+
+faction_reputation_thresholds:
+  - { min: -100, max: -80, label: "토벌명부" }
+  - { min: -79,  max: -50, label: "공개적대" }
+  - { min: -49,  max: -20, label: "경계" }
+  - { min: -19,  max: 19,  label: "중립" }
+  - { min: 20,   max: 49,  label: "알려진이름" }
+  - { min: 50,   max: 79,  label: "명망" }
+  - { min: 80,   max: 99,  label: "핵심우방" }
+  - { min: 100,  max: 100, label: "세력일원" }
+
+currency:
+  base_unit: 문
+  # 참고용 환산
+  전_to_mun: 10
+  냥_to_mun: 1000
+
+default_output_budget:
+  narration_sentences: 8
+  dialogue_lines: 1

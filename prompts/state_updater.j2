@@ -1,0 +1,31 @@
+## State Updater Step — 구조화 변경 JSON
+
+Writer 출력과 Planner 기대치를 바탕으로 DB 반영용 변경 JSON을 생성한다.
+창작 금지. 수치·태그만 결정. JSON 하나만 반환.
+
+### Writer 출력
+```
+{{ writer_output }}
+```
+
+### Planner 기대 변화
+```
+{{ planner_json | tojson(indent=2) }}
+```
+
+### 현재 상태 요약
+```
+{{ state_summary | tojson(indent=2) }}
+```
+
+### 스키마
+{
+  "resources": {"hp": 0, "ki": 0, "mp": 0, "fatigue": 0},
+  "relations": [{"npc_id":"", "delta": 0, "new_label": "", "reason": ""}],
+  "status_effects": [{"key":"", "stage": 0, "action": "apply|worsen|cure"}],
+  "cause_effects": [{"id": null, "type":"은|원|업|연|채", "desc": "", "action": "create|trigger|expire"}],
+  "reputation": {"delta": 0, "faction_deltas": [{"faction":"", "delta": 0}]},
+  "tags_update": {"add": [], "remove": []},
+  "location": null,
+  "time_advance_minutes": 0
+}

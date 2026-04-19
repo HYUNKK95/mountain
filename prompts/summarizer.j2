@@ -1,0 +1,9 @@
+## Summarizer — 장기 기억 요약
+
+아래 N턴의 장면을 3~5문장으로 요약한다. 핵심 사건, 중요한 관계 변화, 인과만 남긴다.
+
+{% for s in recent_scenes -%}
+- 턴 {{ s.turn_index }}: {{ s.key_event | default(s.narration | default("") | truncate(120)) }}
+{% endfor %}
+
+요약 텍스트만 출력.
