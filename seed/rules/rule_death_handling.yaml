@@ -1,0 +1,8 @@
+key: rule_death_handling
+name: 사망 처리 및 복귀
+priority: 6
+tags: [사망, 복귀, 롤백]
+aliases: [죽음, 부활]
+content: |
+  플레이어 사망은 최종 이벤트로 처리된다. 직전 세이브 로드 또는 지정 턴 롤백으로 복귀 가능.
+  NPC 사망은 locked=true 필드에 따라 불가역적이다(부활·환생은 시나리오 기연 한정).

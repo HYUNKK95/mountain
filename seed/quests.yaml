@@ -1,0 +1,19 @@
+- key: quest_escort_first
+  name: 첫 호송 의뢰
+  status_default: 제안
+  progress:
+    step: 0
+    goals: ["표물 수령", "목적지 도착"]
+  reward:
+    money_mun: 50
+    reputation_delta: 2
+
+- key: quest_poison_trace
+  name: 독수 추적
+  status_default: 제안
+  progress:
+    step: 0
+    goals: ["흔적 발견", "독왕부 단서 확보"]
+  reward:
+    money_mun: 100
+    reputation_delta: 3

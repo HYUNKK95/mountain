@@ -1,0 +1,55 @@
+# MASTER_PROMPT §2-2 기반 창작 세력 (저작권 회피: 독창 명칭)
+- key: 정파_화산파
+  name: 화산파
+  classification: 구대문파
+  symbolic_arts: 매화검법·자하신공
+  traits: 검(劍)·정·명예
+  initial_relations:
+    사도_천마신교: -70
+    사도_독왕부: -40
+    정파_남궁세가: 20
+    중립_천표국: 10
+
+- key: 정파_남궁세가
+  name: 남궁세가
+  classification: 오대세가
+  symbolic_arts: 창궁검법
+  traits: 무(武)·가문·혈통
+  initial_relations:
+    정파_화산파: 20
+    사도_천마신교: -60
+    중립_천표국: 15
+
+- key: 정파_개방
+  name: 개방
+  classification: 구대문파
+  symbolic_arts: 타구봉법·항룡18장
+  traits: 정보·의(義)·걸(乞)
+  initial_relations:
+    정파_화산파: 15
+    사도_독왕부: -30
+
+- key: 사도_독왕부
+  name: 독왕부
+  classification: 사도
+  symbolic_arts: 만독심경
+  traits: 독·사(邪)·은밀
+  initial_relations:
+    정파_화산파: -40
+    사도_천마신교: -20
+
+- key: 사도_천마신교
+  name: 천마신교
+  classification: 마도
+  symbolic_arts: 천마신공
+  traits: 마(魔)·통솔
+  initial_relations:
+    정파_화산파: -70
+    정파_남궁세가: -60
+
+- key: 중립_천표국
+  name: 천표국
+  classification: 중립
+  symbolic_arts: 표무십팔식
+  traits: 의협·호송
+  initial_relations: {}

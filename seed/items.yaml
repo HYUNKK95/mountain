@@ -1,0 +1,20 @@
+- key: item_worn_blade
+  name: 낡은 도(刀)
+  category: 무기
+  grade: 하품
+  durability: 80
+- key: item_copper_coins
+  name: 동전 한 꾸러미
+  category: 재화
+  grade: 하품
+- key: item_herb_bag
+  name: 약초 주머니
+  category: 소모품
+  grade: 하품
+  effects:
+    use_heal_hp: 10
+- key: item_jade_token
+  name: 화산파 옥패
+  category: 신분
+  grade: 중품
+  faction_key: 정파_화산파

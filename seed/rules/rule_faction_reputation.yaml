@@ -1,0 +1,8 @@
+key: rule_faction_reputation
+name: 세력 명성 변화
+priority: 6
+tags: [명성, 세력, 평판]
+aliases: [세력평판, 강호명성]
+content: |
+  세력별 명성은 -100~+100. 세력 공헌·배신·정보 제공 등 이벤트로 변동.
+  특정 임계(토벌명부, 핵심우방 등)에 도달 시 고유 이벤트가 해금된다.

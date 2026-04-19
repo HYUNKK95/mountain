@@ -1,0 +1,28 @@
+key: npc_dokwang
+name: 독왕
+faction_key: 사도_독왕부
+position: 당주
+tier: 초절정
+age: 60
+appearance:
+  키: 큰
+  체격: 수척
+  피부: 푸른빛
+  눈: 누렇고 가늘게
+  복장: 검은 장포에 독병 허리띠
+personality: [교활, 집요, 냉소]
+speech_style: "사도 특유의 비웃음 섞인 존대"
+speech_examples:
+  - "살고자 한다면 독을 품어라."
+  - "순리? 그것은 약자의 변명이다."
+martial_arts:
+  만독심경: 92
+  독수살법: 88
+combat_style: 독·암기
+hidden_info: 진짜 신분은 전 화산파 파문제자
+goals: [독문 위상 회복, 중원 제패]
+relation_baseline: -20
+first_scene: null
+locked: true
+alive: true
+last_known_location: 운남 독왕부 본당

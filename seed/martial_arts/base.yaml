@@ -1,0 +1,71 @@
+# 대표 무공(발췌). 관리자 CRUD로 확장 가능.
+- key: art_basic_footwork
+  name: 기초 보법
+  category: 신법
+  grade: 하품
+  faction_key: null
+  attribute: 신법
+  max_proficiency: 100
+  ki_cost: 0
+  ki_regen: 0
+  requirements:
+    tier_min: 범인
+
+- key: art_maehwa_gumbeop
+  name: 매화검법
+  category: 검법
+  grade: 상품
+  faction_key: 정파_화산파
+  attribute: 검
+  max_proficiency: 100
+  ki_cost: 5
+  requirements:
+    tier_min: 삼류
+    faction: 정파_화산파
+
+- key: art_jaha_singong
+  name: 자하신공
+  category: 심법
+  grade: 상품
+  faction_key: 정파_화산파
+  attribute: 내공
+  max_proficiency: 100
+  ki_regen: 2
+  requirements:
+    tier_min: 이류
+    faction: 정파_화산파
+
+- key: art_mandok_simgyeong
+  name: 만독심경
+  category: 심법
+  grade: 극품
+  faction_key: 사도_독왕부
+  attribute: 독
+  max_proficiency: 100
+  ki_regen: 3
+  requirements:
+    tier_min: 일류
+    faction: 사도_독왕부
+
+- key: art_dokhaeng_dobeop
+  name: 독행도법
+  category: 도법
+  grade: 중품
+  faction_key: null
+  attribute: 도
+  max_proficiency: 100
+  ki_cost: 3
+  requirements:
+    tier_min: 이류
+
+- key: art_changgung_gumbeop
+  name: 창궁검법
+  category: 검법
+  grade: 상품
+  faction_key: 정파_남궁세가
+  attribute: 검
+  max_proficiency: 100
+  ki_cost: 5
+  requirements:
+    tier_min: 삼류
+    faction: 정파_남궁세가

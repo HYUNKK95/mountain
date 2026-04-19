@@ -1,0 +1,20 @@
+- key: loc_hwasan_kumgak
+  name: 화산파 검각
+  region: 서북
+  tags: [산중, 정파, 본산]
+- key: loc_dongju_objan
+  name: 산서 동주 객잔
+  region: 중원
+  tags: [객잔, 교차로, 중립]
+- key: loc_dokwang_bon
+  name: 운남 독왕부 본당
+  region: 서남
+  tags: [사도, 밀림, 독]
+- key: loc_namgung_bonga
+  name: 남궁세가 본가
+  region: 동남
+  tags: [세가, 성채]
+- key: loc_saeoe_byeongyeong
+  name: 새외 변경
+  region: 북방
+  tags: [설산, 외지, 이민족]

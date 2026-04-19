@@ -1,0 +1,9 @@
+key: rule_relationship_change
+name: 관계 변화 규칙 및 한도
+priority: 7
+tags: [관계, 감정, 신뢰, 은원]
+aliases: [호감, 적의, 신뢰도]
+content: |
+  관계값은 -100~+100 범위. 한 턴당 ±10 이상 변동은 원칙 금지(예외: 치명적 배신,
+  생명 구원, 사문 말살 등). 감정 라벨은 범위 테이블(config/constants.yaml)에 따라
+  자동 매핑된다. 깊은 신뢰(81~99)에서 급락은 연속 사건으로만 허용된다.

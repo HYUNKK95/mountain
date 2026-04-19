@@ -1,0 +1,28 @@
+key: npc_chunho
+name: 천호
+faction_key: 정파_화산파
+position: 호법
+tier: 절정
+age: 52
+appearance:
+  키: 중간
+  체격: 마른
+  수염: 길고 은색
+  눈: 깊고 차가움
+  복장: 자주색 도포
+personality: [냉철, 원칙, 검도]
+speech_style: "고령의 검사 특유의 간결체"
+speech_examples:
+  - "검은 말을 대신한다."
+  - "경지는 수치가 아니라 길이다."
+martial_arts:
+  매화검법: 85
+  자하신공: 70
+combat_style: 검·내공
+hidden_info: 20년 전 마교 토벌 당시의 상처 인과 보유
+goals: [후인 육성, 마교 잔당 처단]
+relation_baseline: 0
+first_scene: null
+locked: true
+alive: true
+last_known_location: 화산파 검각
